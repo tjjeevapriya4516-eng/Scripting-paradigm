@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive Webpage</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f4f4f4;
+      color: #333;
+    }
+
+    /* Header */
+    header {
+      background: #0077cc;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    /* Navigation */
+    nav {
+      background: #005fa3;
+    }
+
+    nav ul {
+      display: flex;
+      justify-content: center;
+      list-style: none;
+      flex-wrap: wrap;
+    }
+
+    nav ul li {
+      margin: 10px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    /* Main Layout */
+    .container {
+      display: grid;
+      grid-template-columns: 3fr 1fr;
+      gap: 20px;
+      padding: 20px;
+    }
+
+    /* Content */
+    .content {
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+    }
+
+    /* Cards */
+    .card-container {
+      display: flex;
+      gap: 15px;
+      margin-top: 20px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      flex: 1 1 200px;
+      background: #e3f2fd;
+      padding: 20px;
+      border-radius: 8px;
+      text-align: center;
+    }
+
+    /* Footer */
+    footer {
+      background: #0077cc;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+
+    /* Media Query for Tablets */
+    @media (max-width: 768px) {
+      .container {
+        grid-template-columns: 1fr;
+      }
+
+      nav ul {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+
+    /* Media Query for Mobile */
+    @media (max-width: 480px) {
+      header h1 {
+        font-size: 24px;
+      }
+
+      .card {
+        font-size: 14px;
+      }
+
+      nav ul li {
+        margin: 5px 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Responsive Webpage</h1>
+    <p>Using Media Queries and Structured Layout</p>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Services</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Main Container -->
+  <div class="container">
+
+    <!-- Main Content -->
+    <div class="content">
+      <h2>Welcome</h2>
+      <p>
+        This webpage is fully responsive. The layout changes automatically
+        according to screen size using CSS media queries.
+      </p>
+
+      <!-- Cards -->
+      <div class="card-container">
+        <div class="card">
+          <h3>Card 1</h3>
+          <p>Responsive Design</p>
+        </div>
+
+        <div class="card">
+          <h3>Card 2</h3>
+          <p>Structured Layout</p>
+        </div>
+
+        <div class="card">
+          <h3>Card 3</h3>
+          <p>Media Queries</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+      <h3>Sidebar</h3>
+      <p>
+        This sidebar moves below the content section on smaller screens.
+      </p>
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Responsive Web Design</p>
+  </footer>
+
+</body>
+</html>
